@@ -40,7 +40,7 @@
       "summary": "Created Python scripts for automating data collection, OCR, sentiment analysis, and reporting tasks.",
       "description": "Engineered robust Python-based automation frameworks including web scraping, sentiment analysis workflows, and an end-to-end document extraction solution combining Azure Document Intelligence with React and Python.",
       "image": null,
-      "skillIds": ["skill-python", "skill-azure", "skill-pyspark"],
+      "skillIds": ["skill-python", "skill-react", "skill-azure", "skill-document-intelligence", "skill-pyspark"],
       "links": {
         "live": null,
         "repo": null

@@ -20,9 +20,12 @@
         "Directed data quality and reconciliation initiatives — covering validations, migration checks, and reconciliation workflows using Alteryx, SQL Server, and Power BI — delivering client-facing outputs that were highly commended.",
         "Spearheaded an HR analytics platform, including a gamified employee energy dashboard, built on Fabric pipelines with parquet-backed storage for reliable, high-performance analytics.",
         "Performed in-depth code reviews and documented architecture and process flows to support team standards.",
-        "Led business analysis efforts — shaping project scope, engaging stakeholders, and translating requirements into technical designs — ensuring delivery aligned with business objectives."
+        "Led business analysis efforts — shaping project scope, engaging stakeholders, and translating requirements into technical designs — ensuring delivery aligned with business objectives.",
+        "Managed multiple concurrent projects across regions, ensuring high-quality, timely delivery while allocating work to, coordinating, and mentoring junior and intermediate developers.",
+        "Implemented React applications purpose-built for SharePoint, leveraging PnPJS and the SPFx framework to deploy and debug pro-code solutions.",
+        "Spearheaded research into and adoption of SPFx-based deployment of React pages within SharePoint infrastructure, delivering tutorials and mentoring developers on the new framework."
       ],
-      "skillIds": ["skill-python", "skill-csharp", "skill-powerbi", "skill-fabric", "skill-azure", "skill-terraform", "skill-azuredevops", "skill-solution-arch", "skill-tech-lead", "skill-business-analysis"]
+      "skillIds": ["skill-python", "skill-csharp", "skill-react", "skill-powerbi", "skill-fabric", "skill-azure", "skill-document-intelligence", "skill-terraform", "skill-azuredevops", "skill-sharepoint-spfx", "skill-alteryx", "skill-solution-arch", "skill-tech-lead", "skill-business-analysis", "skill-stakeholder"]
     },
     {
       "id": "exp-tsebo-data",
@@ -39,7 +42,7 @@
         "Led business analysis efforts, defining project scope and managing delivery timelines.",
         "Managed monthly sentiment analysis reviews and generation of AI insights on the feedback received.",
         "Created Databricks pipelines to automate financial data ETL processes to build niche dashboards for executives.",
-        "Built and Automated a custom end to end solution for a Contracts Register Repository."
+        "Built and automated a custom end to end solution for a Contracts Register Repository."
       ],
       "skillIds": ["skill-python", "skill-powerbi", "skill-synapse", "skill-databricks", "skill-powerplatform", "skill-azure", "skill-business-analysis"]
     },
@@ -60,7 +63,7 @@
         "Managed SharePoint sites, permissions and other ad-hoc tasks.",
         "Contributed to team growth and collaboration."
       ],
-      "skillIds": ["skill-python", "skill-powerbi", "skill-powerplatform", "skill-business-analysis"]
+      "skillIds": ["skill-python", "skill-powerbi", "skill-powerplatform", "skill-sharepoint-spfx", "skill-business-analysis"]
     },
     {
       "id": "exp-customapps-junior",
@@ -95,7 +98,7 @@
         "Power Apps & Power Automate Development and support.",
         "Created business centric tools."
       ],
-      "skillIds": ["skill-sql", "skill-powerplatform"]
+      "skillIds": ["skill-sql", "skill-powerplatform", "skill-sharepoint-spfx", "skill-ssis", "skill-qlik"]
     },
     {
       "id": "exp-pczone",

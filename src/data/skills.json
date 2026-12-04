@@ -25,6 +25,11 @@
       "id": "cat-arch",
       "label": "Architecture & Delivery",
       "icon": "FiBriefcase"
+    },
+    {
+      "id": "cat-other",
+      "label": "Other",
+      "icon": "FiCpu"
     }
   ],
   "items": [
@@ -37,6 +42,12 @@
     {
       "id": "skill-csharp",
       "name": "C# / .NET",
+      "categoryId": "cat-languages",
+      "level": 90
+    },
+    {
+      "id": "skill-react",
+      "name": "React",
       "categoryId": "cat-languages",
       "level": 90
     },
@@ -113,6 +124,18 @@
       "level": 90
     },
     {
+      "id": "skill-alteryx",
+      "name": "Alteryx",
+      "categoryId": "cat-data",
+      "level": 88
+    },
+    {
+      "id": "skill-qlik",
+      "name": "Qlik",
+      "categoryId": "cat-data",
+      "level": 82
+    },
+    {
       "id": "skill-azure",
       "name": "Microsoft Azure",
       "categoryId": "cat-cloud",
@@ -141,6 +164,12 @@
       "name": "Firebase / Vercel",
       "categoryId": "cat-cloud",
       "level": 82
+    },
+    {
+      "id": "skill-document-intelligence",
+      "name": "Azure Document Intelligence",
+      "categoryId": "cat-cloud",
+      "level": 88
     },
     {
       "id": "skill-docker",
@@ -179,6 +208,18 @@
       "level": 90
     },
     {
+      "id": "skill-sharepoint-spfx",
+      "name": "SharePoint / PnPJS / SPFx",
+      "categoryId": "cat-tools",
+      "level": 92
+    },
+    {
+      "id": "skill-ssis",
+      "name": "SSIS",
+      "categoryId": "cat-tools",
+      "level": 85
+    },
+    {
       "id": "skill-solution-arch",
       "name": "Solution Architecture & System Flow Design",
       "categoryId": "cat-arch",
@@ -201,6 +242,24 @@
       "name": "Timeline & Stakeholder Management",
       "categoryId": "cat-arch",
       "level": 88
+    },
+    {
+      "id": "skill-linux",
+      "name": "Linux / Kali Linux",
+      "categoryId": "cat-other",
+      "level": 82
+    },
+    {
+      "id": "skill-iot",
+      "name": "IoT (Raspberry Pi / Arduino)",
+      "categoryId": "cat-other",
+      "level": 80
+    },
+    {
+      "id": "skill-virtualization",
+      "name": "Cisco Packet Tracer / VMware / VirtualBox",
+      "categoryId": "cat-other",
+      "level": 82
     }
   ]
 }
