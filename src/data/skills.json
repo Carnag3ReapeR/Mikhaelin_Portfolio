@@ -27,6 +27,11 @@
       "icon": "FiBriefcase"
     },
     {
+      "id": "cat-security",
+      "label": "Security & Quality Assurance",
+      "icon": "FiShield"
+    },
+    {
       "id": "cat-other",
       "label": "Other",
       "icon": "FiCpu"
@@ -220,6 +225,30 @@
       "level": 85
     },
     {
+      "id": "skill-checkmarx",
+      "name": "Checkmarx",
+      "categoryId": "cat-security",
+      "level": 92
+    },
+    {
+      "id": "skill-mend",
+      "name": "Mend",
+      "categoryId": "cat-security",
+      "level": 90
+    },
+    {
+      "id": "skill-sonarqube",
+      "name": "SonarQube",
+      "categoryId": "cat-security",
+      "level": 92
+    },
+    {
+      "id": "skill-secure-dev",
+      "name": "SAST / SCA / Secure Development / Vulnerability Remediation",
+      "categoryId": "cat-security",
+      "level": 90
+    },
+    {
       "id": "skill-solution-arch",
       "name": "Solution Architecture & System Flow Design",
       "categoryId": "cat-arch",
@@ -242,6 +271,18 @@
       "name": "Timeline & Stakeholder Management",
       "categoryId": "cat-arch",
       "level": 88
+    },
+    {
+      "id": "skill-career-development",
+      "name": "Technical Mentoring & Career Development",
+      "categoryId": "cat-arch",
+      "level": 92
+    },
+    {
+      "id": "skill-resource-allocation",
+      "name": "Resource Allocation & Cross-Regional Team Coordination",
+      "categoryId": "cat-arch",
+      "level": 90
     },
     {
       "id": "skill-linux",

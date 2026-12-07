@@ -10,7 +10,17 @@
       "startDate": "2025-01",
       "endDate": null,
       "bullets": [
-        "Provided technical leadership on high-priority initiatives — defining solution architecture, setting development standards, managing technical risk, and mentoring junior developers throughout delivery.",
+        "Provided technical leadership across multiple high-priority initiatives — defining solution architecture, establishing development standards, managing technical risk, and overseeing technical delivery.",
+        "Led and coordinated development teams across multiple concurrent projects, including developers in other regions, ensuring alignment on technical requirements, delivery timelines, and development standards.",
+        "Mentored junior and intermediate developers, providing technical guidance, conducting knowledge-sharing sessions, and supporting professional and career development through ongoing coaching and feedback.",
+        "Managed technical resource allocation and delegated development tasks across projects, ensuring efficient workload distribution and consistent delivery of high-quality solutions.",
+        "Researched, evaluated, and introduced new technologies and development approaches to improve solution delivery, including adopting SharePoint Framework (SPFx) for deploying React-based applications within SharePoint.",
+        "Architected and implemented SPFx-based React applications, leveraging PnPJS to interact with SharePoint lists and libraries for scalable pro-code solutions.",
+        "Spearheaded the research, implementation, and internal adoption of SPFx development practices, producing technical documentation and tutorials while mentoring developers.",
+        "Supported Information Security initiatives by ensuring project implementations adhered to global firm security standards, secure development practices, and enterprise compliance requirements.",
+        "Utilised Checkmarx, Mend, and SonarQube for application security and code quality scans, identifying vulnerabilities, security risks, and code quality issues.",
+        "Managed vulnerability remediation activities, reviewing scan findings, coordinating with developers, and implementing corrective measures to resolve security weaknesses and improve application reliability.",
+        "Conducted ongoing code quality assessments and security reviews, ensuring applications met internal development standards and Information Security requirements.",
         "Architected and delivered enterprise-grade Power BI solutions, applying advanced DAX, M Query, and data modelling practices to drive strategic insights across multiple client engagements.",
         "Led the design and implementation of Microsoft Fabric data pipelines, overseeing ingestion, transformation, orchestration, and semantic model development using a thin-layer architecture.",
         "Engineered robust Python-based automation — including data extraction frameworks, complex transformations, and web-scraping solutions — to streamline operational processes.",
@@ -19,13 +29,10 @@
         "Built an end-to-end document extraction solution combining Azure Document Intelligence with React and Python.",
         "Directed data quality and reconciliation initiatives — covering validations, migration checks, and reconciliation workflows using Alteryx, SQL Server, and Power BI — delivering client-facing outputs that were highly commended.",
         "Spearheaded an HR analytics platform, including a gamified employee energy dashboard, built on Fabric pipelines with parquet-backed storage for reliable, high-performance analytics.",
-        "Performed in-depth code reviews and documented architecture and process flows to support team standards.",
         "Led business analysis efforts — shaping project scope, engaging stakeholders, and translating requirements into technical designs — ensuring delivery aligned with business objectives.",
-        "Managed multiple concurrent projects across regions, ensuring high-quality, timely delivery while allocating work to, coordinating, and mentoring junior and intermediate developers.",
-        "Implemented React applications purpose-built for SharePoint, leveraging PnPJS and the SPFx framework to deploy and debug pro-code solutions.",
-        "Spearheaded research into and adoption of SPFx-based deployment of React pages within SharePoint infrastructure, delivering tutorials and mentoring developers on the new framework."
+        "Managed multiple concurrent projects across regions, ensuring high-quality, timely delivery while allocating work to, coordinating, and mentoring junior and intermediate developers."
       ],
-      "skillIds": ["skill-python", "skill-csharp", "skill-react", "skill-powerbi", "skill-fabric", "skill-azure", "skill-document-intelligence", "skill-terraform", "skill-azuredevops", "skill-sharepoint-spfx", "skill-alteryx", "skill-solution-arch", "skill-tech-lead", "skill-business-analysis", "skill-stakeholder"]
+      "skillIds": ["skill-python", "skill-csharp", "skill-react", "skill-powerbi", "skill-fabric", "skill-azure", "skill-document-intelligence", "skill-terraform", "skill-azuredevops", "skill-sharepoint-spfx", "skill-alteryx", "skill-checkmarx", "skill-mend", "skill-sonarqube", "skill-secure-dev", "skill-solution-arch", "skill-tech-lead", "skill-career-development", "skill-resource-allocation", "skill-business-analysis", "skill-stakeholder"]
     },
     {
       "id": "exp-tsebo-data",

@@ -7,15 +7,16 @@
   "location": "KwaZulu-Natal",
   "email": "ramsaroopm@gmail.com",
   "phone": "0837849345",
-  "resumeFile": "./Mikhaelin Ramsaroop - CV (Latest).docx",
+  "resumeFile": "./Mikhaelin Ramsaroop - CV (Latest).pdf",
   "availableForWork": true,
   "avatar": "./images/avatar.jpg",
   "about": {
     "heading": "A little about me",
     "paragraphs": [
-      "Senior software developer and technical lead with 7+ years building and architecting full-stack, cloud, and data engineering solutions across Python, .NET, and the Microsoft Azure / Power Platform ecosystem.",
-      "Equally comfortable writing production code, designing system architecture, and leading delivery — recent work spans Microsoft Fabric pipelines, enterprise Power BI platforms, Terraform-driven Azure infrastructure, and CI/CD automation, alongside mentoring junior developers and owning solution design on high-priority client engagements.",
-      "Looking for a senior development or technical leadership role where I can stay hands-on with code while helping shape how a team builds."
+      "Senior software developer and technical lead with 7+ years building, architecting, and delivering full-stack, cloud, and data engineering solutions across Python, .NET, and the Microsoft Azure / Power Platform ecosystem.",
+      "Equally comfortable writing production code, designing system architecture, and leading technical delivery across multiple concurrent projects and regional teams. Experienced in mentoring junior developers, driving technology adoption, establishing development standards, and ensuring solutions meet enterprise security and quality requirements.",
+      "Recent work spans Microsoft Fabric pipelines, enterprise Power BI platforms, Terraform-driven Azure infrastructure, SPFx-based SharePoint solutions, and CI/CD automation.",
+      "Looking for a senior development or technical leadership role where I can remain hands-on with code while helping shape engineering practices, develop technical talent, and drive solution delivery."
     ],
     "highlights": [
       {
@@ -49,7 +50,7 @@
       "whoami",
       "→ Mikhaelin Ramsaroop — Senior Software Developer | Technical Lead",
       "cat skills.txt",
-      "→ Python · C# · Azure · Fabric · Power Platform · Terraform"
+      "→ Python · C# · Azure · Fabric · SPFx · Terraform · Security"
     ],
     "roles": [
       "Senior Software Developer",
@@ -71,6 +72,9 @@
       "Microsoft Fabric",
       "Power Platform",
       "Terraform",
+      "SPFx",
+      "Application Security",
+      "Technical Leadership",
       "portfolio"
     ]
   }
